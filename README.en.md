@@ -17,6 +17,8 @@ On that page, download the `Clipoteca-Setup-<version>.exe` file.
 - **MP3** at 320, 192 or 128 kbps.
 - A **queue** with progress, 1 to 4 simultaneous downloads, with pause, resume, cancel and retry.
 - **Completed** list: play inside the app, open with Windows, show in folder.
+- **System tray** and **mini player**, to listen or watch without the large window in the way.
+- An **equalizer** with presets and a custom setting, and **spectrum bars** in several colors.
 - Choose the destination folder (the default is `Downloads\Clipoteca`).
 - A `clipo` terminal command, for automation and AI assistants.
 
@@ -63,6 +65,31 @@ playing while you switch screens. Click the small video to expand it.
 | F | full screen |
 | Esc | collapse |
 
+**Anterior** (Previous) and **Próxima** (Next) — in the player bar, the mini player, the tray menu and your keyboard's media keys —
+walk the **Concluídos** list among items of the same kind: music with music, video with video. When a track ends, playback stops.
+
+### System tray
+
+**Minimizing** sends the app to the tray, next to the clock (on Windows 11 the icon may be under the **^** arrow); music and
+downloads keep going. Click the icon to open the window. Right-click for **Pausar/Reproduzir** (Pause/Play), **Anterior**,
+**Próxima**, **Mini player**, **Abrir o Clipoteca** (Open) and **Sair** (Quit). The **X** on the large window still closes the app.
+
+### Mini player
+
+The **Mini player** button on the player bar turns the window into a small one, showing the cover art or the video. Drag it by any
+spot that is not a button. The pin keeps it on top of other windows (some full-screen games stay above it anyway); the arrows go
+back to the large window; ✕ hides it in the tray.
+
+### Spectrum bars and equalizer
+
+The **spectrum bars** appear on the player bar and in the mini player. Click them to change the color (Coral, Ciano, Verde, Roxo,
+Amarelo, Branco, **Pela capa** — from the cover art — or **Por altura** — by height). In **Configurações** (Settings) you can pick
+the color or turn them off.
+
+In **Equalizador**, choose a preset (Neutro, Pop, Rock, Jazz, EDM, Eletrônico, Clássico, R&B, Acústico) or **Personalizado**
+(Custom), with five bands, **Grave** (Bass) and **Surround**. It applies to music and video played in the app; your downloaded files
+are not changed.
+
 ### MP4 above 1080p
 
 YouTube offers the H.264 codec only up to 1080p. At 1440p and 2160p the file comes in another codec (VP9 or AV1), which may not
@@ -108,10 +135,23 @@ Standard output contains only JSON, one line per result; progress goes to standa
 
 Download the new installer and run it over the old one. History, settings and already downloaded programs are kept.
 
+If Clipoteca is open (the window, the tray icon, or a `clipo` command running in a terminal), the installer asks **"O Clipoteca está aberto.
+Fechar e continuar?"** (Clipoteca is open. Close it and continue?). If you answer **Sim** (Yes), a download in progress is
+interrupted and comes back as **Pausado** (Paused) the next time you open the app; a running `clipo download` is terminated and
+ends with an error. In a silent installation (no question windows), the open app is closed without asking. If you answer
+**Não** (No), the installation is left unchanged. If the app cannot be closed, the installation is also left unchanged, although a
+download may already have been interrupted: close the app and try again.
+
 ## Uninstall
 
 **Windows Settings → Apps → Installed apps → Clipoteca → Uninstall** (on Windows 10: **Apps → Apps & features**). This removes
 the app, yt-dlp and FFmpeg. Your videos and history (`%APPDATA%\Clipoteca`) stay on your computer.
+
+From version 2.4.0 on, if Clipoteca is open, the uninstaller also offers to close it before continuing; in a silent
+uninstallation, it closes the app without asking. A download in progress is interrupted and comes back as **Pausado** (Paused) if
+you install the app again; a running `clipo download` is terminated and ends with an error. If you answer **Não** (No), no file is
+removed. If the app cannot be closed, no file is removed, although a download may already have been interrupted; a silent
+uninstallation then ends with an error and no message. Close the app and try again. In 2.2.0, close the app before uninstalling.
 
 ## Verify the downloaded file
 

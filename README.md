@@ -17,6 +17,8 @@ Na página que abrir, baixe o arquivo `Clipoteca-Setup-<versão>.exe`.
 - **MP3** em 320, 192 ou 128 kbps.
 - **Fila** com progresso, de 1 a 4 downloads ao mesmo tempo, com pausar, continuar, cancelar e tentar de novo.
 - **Concluídos**: reproduzir dentro do app, abrir no Windows, mostrar na pasta.
+- **Bandeja do Windows** e **mini player**, para ouvir ou assistir sem a janela grande na frente.
+- **Equalizador** com estilos prontos e ajuste próprio, e **barrinhas do som** em várias cores.
 - Escolha da pasta de destino (o padrão é `Downloads\Clipoteca`).
 - Comando de terminal `clipo`, para automações e assistentes de IA.
 
@@ -61,6 +63,29 @@ de tela. Clique no mini-vídeo para expandir.
 | M | tirar ou devolver o som |
 | F | tela cheia |
 | Esc | recolher |
+
+**Anterior** e **Próxima** (na barra, no mini player, na bandeja e nas teclas de mídia do teclado) andam pela lista
+**Concluídos**, entre itens do mesmo tipo: música com música, vídeo com vídeo. Quando a faixa termina, a reprodução para.
+
+### Bandeja
+
+**Minimizar** guarda o app na bandeja, perto do relógio (no Windows 11 o ícone pode ficar na setinha **^**); a música e os
+downloads continuam. Um clique no ícone abre a janela. O botão direito traz **Pausar/Reproduzir**, **Anterior**, **Próxima**,
+**Mini player**, **Abrir o Clipoteca** e **Sair**. O **X** da janela grande continua encerrando o app.
+
+### Mini player
+
+O botão **Mini player** da barra do reprodutor transforma a janela numa janelinha, com a capa ou o vídeo. Arraste por qualquer
+ponto que não seja botão. O alfinete deixa a janelinha por cima das outras (alguns jogos em tela cheia ficam por cima mesmo
+assim); as setas voltam à janela grande; o ✕ esconde na bandeja.
+
+### Barrinhas e equalizador
+
+As **barrinhas do som** aparecem na barra do reprodutor e no mini player. Clique nelas para trocar a cor (Coral, Ciano, Verde,
+Roxo, Amarelo, Branco, **Pela capa** ou **Por altura**). Em **Configurações** dá para escolher a cor ou desligá-las.
+
+Em **Equalizador**, escolha um estilo (Neutro, Pop, Rock, Jazz, EDM, Eletrônico, Clássico, R&B, Acústico) ou **Personalizado**,
+com cinco faixas, **Grave** e **Surround**. Vale para músicas e vídeos tocados no app; os arquivos baixados não mudam.
 
 ### MP4 acima de 1080p
 
@@ -107,11 +132,23 @@ falha, `2` uso incorreto, `3` faltam os programas, `130` interrompido.
 
 Baixe o instalador novo e execute por cima. O histórico, as configurações e os programas já baixados são mantidos.
 
+Se o Clipoteca estiver aberto (a janela, o ícone na bandeja ou um `clipo` rodando no terminal), o instalador pergunta **"O Clipoteca está aberto.
+Fechar e continuar?"**. Respondendo "Sim", um download em andamento é interrompido e volta como **Pausado** na próxima vez que
+você abrir o app; um `clipo download` em execução é encerrado com erro. Numa instalação silenciosa (sem janelas de pergunta), o
+app aberto é fechado sem perguntar. Se você responder "Não", a instalação fica como estava. Se o app não puder ser fechado, a
+instalação também fica como estava, embora um download possa já ter sido interrompido: feche o app e tente de novo.
+
 ## Desinstalar
 
 **Configurações do Windows → Aplicativos → Aplicativos instalados → Clipoteca → Desinstalar** (no Windows 10: **Aplicativos →
 Aplicativos e recursos**). Isso remove o app, o yt-dlp e o FFmpeg. Os seus vídeos e o histórico (`%APPDATA%\Clipoteca`) continuam
 no computador.
+
+A partir da versão 2.4.0, se o Clipoteca estiver aberto, o desinstalador também oferece fechá-lo antes de continuar; numa
+desinstalação silenciosa, fecha sem perguntar. Um download em andamento é interrompido e volta como **Pausado** se você instalar o
+app de novo; um `clipo download` em execução é encerrado com erro. Se você responder "Não", nenhum arquivo é removido. Se o app não
+puder ser fechado, nenhum arquivo é removido, embora um download possa já ter sido interrompido; na desinstalação silenciosa, ela
+termina com erro e sem mensagem. Feche o app e tente de novo. Na 2.2.0, feche o app antes de desinstalar.
 
 ## Conferir o arquivo baixado
 
