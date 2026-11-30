@@ -2,8 +2,8 @@
 
 # Clipoteca
 
-Download YouTube videos as **MP4**, or just the audio as **MP3**, with a download queue and a built-in player. A free Windows
-application.
+Download YouTube videos as **MP4**, or just the audio as **MP3**, with a download queue, and listen and watch inside the app:
+folders, favorites and playlists. A free Windows application.
 
 ## [⬇ Download the latest version](https://github.com/adrianosantostreina/Clipoteca/releases/latest)
 
@@ -16,13 +16,16 @@ On that page, download the `Clipoteca-Setup-<version>.exe` file.
   2160p, 1440p, 1080p, 720p, 480p or 360p, depending on what the video offers. For 1440p or 2160p, pick the resolution.
 - **MP3** at 320, 192 or 128 kbps.
 - A **queue** with progress, 1 to 4 simultaneous downloads, with pause, resume, cancel and retry.
-- **Completed** list: play inside the app, open with Windows, show in folder.
+- **Baixados** (Downloaded) list: play inside the app, open with Windows, show in folder.
+- **Pastas** (Folders): plays everything in the downloads folder, including music and videos you copied there yourself, with
+  subfolders.
+- **Favoritos** (Favorites, ♥) and named **Playlists**; **shuffle** and **repeat**.
 - **System tray** and **mini player**, to listen or watch without the large window in the way.
 - An **equalizer** with presets and a custom setting, and **spectrum bars** in several colors.
 - Choose the destination folder (the default is `Downloads\Clipoteca`).
 - A `clipo` terminal command, for automation and AI assistants.
 
-One video per link: playlists and channels are not supported yet.
+One video per link: downloading YouTube playlists and channels is not supported yet.
 
 **The application's interface and messages are in Portuguese.** The Portuguese labels are shown below next to their English
 meaning.
@@ -50,12 +53,12 @@ The app is installed for your user only, in `%LOCALAPPDATA%\Clipoteca`.
 
 1. In **Baixar** (Download), paste the video link (**Colar**, Paste) and click **Analisar** (Analyze).
 2. Choose **MP4** or **MP3**, the quality and the folder, then click **Baixar** (Download).
-3. Follow it in **Fila** (Queue). When it finishes, the file appears in **Concluídos** (Completed).
+3. Follow it in **Fila** (Queue). When it finishes, the file appears in **Baixados** (Downloaded).
 
 ### Player
 
-In **Concluídos** (Completed), **Reproduzir** (Play) plays the video or audio in a bar at the bottom of the window, which keeps
-playing while you switch screens. Click the small video to expand it.
+In **Baixados** (Downloaded), **Reproduzir** (Play) plays the video or audio in a bar at the bottom of the window, which keeps
+playing while you switch screens. Click the small video to expand it. When a track ends, the next one starts.
 
 | Key | Action |
 | --- | --- |
@@ -66,7 +69,19 @@ playing while you switch screens. Click the small video to expand it.
 | Esc | collapse |
 
 **Anterior** (Previous) and **Próxima** (Next) — in the player bar, the mini player, the tray menu and your keyboard's media keys —
-walk the **Concluídos** list among items of the same kind: music with music, video with video. When a track ends, playback stops.
+walk the list the track came from: the open folder, the favorites, the playlist or, in **Baixados**, items of the same kind (music
+with music, video with video). The bar also has **shuffle** and **repeat** (off, all or one).
+
+### Folders, favorites and playlists
+
+- **Pastas** (Folders) shows the downloads folder and its subfolders: click a folder to enter it and **Voltar um nível** (Up one
+  level) to go back. Playing a file plays the whole folder from it. Formats: MP3, M4A, AAC, FLAC, OGG, Opus and WAV (audio), MP4
+  and WebM (video).
+- The **♥** on each track (and on the player bar) saves it to **Favoritos** (Favorites); **Tocar todos** (Play all) plays the list.
+- The **+** adds to a playlist. In **Playlists**, create, rename and delete your lists; deleting a playlist does not delete the
+  files.
+- If a file is moved or deleted, it disappears from Baixados and shows as **Arquivo não encontrado** (File not found) in Favorites
+  and Playlists, where **Remover** (Remove) takes it out.
 
 ### System tray
 

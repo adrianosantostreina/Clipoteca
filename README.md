@@ -2,8 +2,8 @@
 
 # Clipoteca
 
-Baixe vídeos do YouTube em **MP4** ou só o áudio em **MP3**, com fila de downloads e reprodutor embutido. Aplicativo para Windows,
-gratuito.
+Baixe vídeos do YouTube em **MP4** ou só o áudio em **MP3**, com fila de downloads, e ouça e assista no próprio app: pastas,
+favoritos e playlists. Aplicativo para Windows, gratuito.
 
 ## [⬇ Baixar a versão mais recente](https://github.com/adrianosantostreina/Clipoteca/releases/latest)
 
@@ -16,13 +16,16 @@ Na página que abrir, baixe o arquivo `Clipoteca-Setup-<versão>.exe`.
   480p ou 360p, conforme o que o vídeo oferece. Para 1440p ou 2160p, escolha a resolução.
 - **MP3** em 320, 192 ou 128 kbps.
 - **Fila** com progresso, de 1 a 4 downloads ao mesmo tempo, com pausar, continuar, cancelar e tentar de novo.
-- **Concluídos**: reproduzir dentro do app, abrir no Windows, mostrar na pasta.
+- **Baixados**: reproduzir dentro do app, abrir no Windows, mostrar na pasta.
+- **Pastas**: toca tudo o que está na pasta de downloads, inclusive músicas e vídeos que você mesmo copiou para lá, com
+  subpastas.
+- **Favoritos** (♥) e **Playlists** com nome; **aleatório** e **repetir**.
 - **Bandeja do Windows** e **mini player**, para ouvir ou assistir sem a janela grande na frente.
 - **Equalizador** com estilos prontos e ajuste próprio, e **barrinhas do som** em várias cores.
 - Escolha da pasta de destino (o padrão é `Downloads\Clipoteca`).
 - Comando de terminal `clipo`, para automações e assistentes de IA.
 
-Um vídeo por link: playlists e canais ainda não são suportados.
+Um vídeo por link: baixar playlists e canais do YouTube ainda não é suportado.
 
 A interface e as mensagens do aplicativo são em **português**.
 
@@ -49,12 +52,12 @@ O app é instalado só para o seu usuário, em `%LOCALAPPDATA%\Clipoteca`.
 
 1. Em **Baixar**, cole o link do vídeo (botão **Colar**) e clique em **Analisar**.
 2. Escolha **MP4** ou **MP3**, a qualidade e a pasta, e clique em **Baixar**.
-3. Acompanhe em **Fila**. Quando terminar, o arquivo aparece em **Concluídos**.
+3. Acompanhe em **Fila**. Quando terminar, o arquivo aparece em **Baixados**.
 
 ### Reprodutor
 
-Em **Concluídos**, **Reproduzir** toca o vídeo ou o áudio numa barra na base da janela, que continua tocando enquanto você muda
-de tela. Clique no mini-vídeo para expandir.
+Em **Baixados**, **Reproduzir** toca o vídeo ou o áudio numa barra na base da janela, que continua tocando enquanto você muda
+de tela. Clique no mini-vídeo para expandir. Quando a faixa termina, a próxima começa sozinha.
 
 | Tecla | Ação |
 | --- | --- |
@@ -64,8 +67,20 @@ de tela. Clique no mini-vídeo para expandir.
 | F | tela cheia |
 | Esc | recolher |
 
-**Anterior** e **Próxima** (na barra, no mini player, na bandeja e nas teclas de mídia do teclado) andam pela lista
-**Concluídos**, entre itens do mesmo tipo: música com música, vídeo com vídeo. Quando a faixa termina, a reprodução para.
+**Anterior** e **Próxima** (na barra, no mini player, na bandeja e nas teclas de mídia do teclado) andam pela lista de onde a
+faixa veio: a pasta aberta, os favoritos, a playlist ou, em **Baixados**, os itens do mesmo tipo (música com música, vídeo com
+vídeo). Na barra ficam também **aleatório** e **repetir** (desligado, todas ou uma).
+
+### Pastas, favoritos e playlists
+
+- **Pastas** mostra a pasta de downloads e as subpastas dela: entre numa pasta com um clique e volte com **Voltar um nível**.
+  Tocar um arquivo toca a pasta inteira, a partir dele. Formatos: MP3, M4A, AAC, FLAC, OGG, Opus e WAV (áudio), MP4 e WebM
+  (vídeo).
+- O **♥** de cada faixa (e o da barra do reprodutor) guarda em **Favoritos**; **Tocar todos** toca a lista.
+- O **+** adiciona a uma playlist. Em **Playlists**, crie, renomeie e apague as suas listas; apagar uma playlist não apaga os
+  arquivos.
+- Se um arquivo for movido ou apagado, ele some de Baixados e aparece como **Arquivo não encontrado** em Favoritos e Playlists,
+  de onde sai com **Remover**.
 
 ### Bandeja
 
