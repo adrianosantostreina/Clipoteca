@@ -84,15 +84,20 @@ vídeo). Na barra ficam também **aleatório** e **repetir** (desligado, todas o
 
 ### Bandeja
 
-**Minimizar** guarda o app na bandeja, perto do relógio (no Windows 11 o ícone pode ficar na setinha **^**); a música e os
-downloads continuam. Um clique no ícone abre a janela. O botão direito traz **Pausar/Reproduzir**, **Anterior**, **Próxima**,
-**Mini player**, **Abrir o Clipoteca** e **Sair**. O **X** da janela grande continua encerrando o app.
+O Clipoteca fica **sempre na barra de tarefas** (janela grande, mini player ou minimizado). **Minimizar** é o minimizar normal
+do Windows: o botão fica na barra e a música e os downloads continuam. Ao passar o mouse sobre o botão na barra, a miniatura
+ganha **Anterior**, **Reproduzir/Pausar** e **Próxima**.
+
+A **bandeja**, perto do relógio (no Windows 11 o ícone pode ficar na setinha **^**), segue ali o tempo todo: um clique no ícone
+abre a janela, e o botão direito traz **Pausar/Reproduzir**, **Anterior**, **Próxima**, **Mini player**, **Abrir o Clipoteca** e
+**Sair**. Só o **✕ do mini player** (ou Alt+F4 nele) esconde o app na bandeja, tocando; da primeira vez aparece um aviso. O **X**
+da janela grande continua encerrando o app.
 
 ### Mini player
 
 O botão **Mini player** da barra do reprodutor transforma a janela numa janelinha, com a capa ou o vídeo. Arraste por qualquer
-ponto que não seja botão. O alfinete deixa a janelinha por cima das outras (alguns jogos em tela cheia ficam por cima mesmo
-assim); as setas voltam à janela grande; o ✕ esconde na bandeja.
+ponto que não seja botão. É compacto: capa quadrada ao lado do título e dos controles. O alfinete deixa a janelinha por cima
+das outras (alguns jogos em tela cheia ficam por cima mesmo assim); as setas voltam à janela grande; o ✕ esconde na bandeja.
 
 ### Barrinhas e equalizador
 

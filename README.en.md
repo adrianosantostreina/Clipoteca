@@ -85,15 +85,20 @@ with music, video with video). The bar also has **shuffle** and **repeat** (off,
 
 ### System tray
 
-**Minimizing** sends the app to the tray, next to the clock (on Windows 11 the icon may be under the **^** arrow); music and
-downloads keep going. Click the icon to open the window. Right-click for **Pausar/Reproduzir** (Pause/Play), **Anterior**,
-**Próxima**, **Mini player**, **Abrir o Clipoteca** (Open) and **Sair** (Quit). The **X** on the large window still closes the app.
+Clipoteca **always stays in the taskbar** (large window, mini player or minimized). **Minimizing** is the normal Windows
+minimize: the button stays in the taskbar and music and downloads keep going. Hover over the button in the taskbar and the
+thumbnail has **Anterior** (Previous), **Reproduzir/Pausar** (Play/Pause) and **Próxima** (Next) buttons.
+
+The **tray icon**, next to the clock (on Windows 11 it may be under the **^** arrow), is always there too: click it to open the
+window, or right-click for **Pausar/Reproduzir**, **Anterior**, **Próxima**, **Mini player**, **Abrir o Clipoteca** (Open) and
+**Sair** (Quit). Only the **✕ on the mini player** (or Alt+F4 on it) hides the app in the tray, still playing; a notice shows up
+the first time. The **X** on the large window still closes the app.
 
 ### Mini player
 
 The **Mini player** button on the player bar turns the window into a small one, showing the cover art or the video. Drag it by any
-spot that is not a button. The pin keeps it on top of other windows (some full-screen games stay above it anyway); the arrows go
-back to the large window; ✕ hides it in the tray.
+spot that is not a button. It is compact: a square cover next to the title and controls. The pin keeps it on top of other windows
+(some full-screen games stay above it anyway); the arrows go back to the large window; ✕ hides it in the tray.
 
 ### Spectrum bars and equalizer
 
