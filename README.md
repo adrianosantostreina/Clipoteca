@@ -5,6 +5,8 @@
 Baixe vídeos do YouTube em **MP4** ou só o áudio em **MP3**, com fila de downloads, e ouça e assista no próprio app: pastas,
 favoritos e playlists. Aplicativo para Windows, gratuito.
 
+![Clipoteca tocando um vídeo, com a lista de Baixados e a barra do reprodutor](imagens/topo.png)
+
 ## [⬇ Baixar a versão mais recente](https://github.com/adrianosantostreina/Clipoteca/releases/latest)
 
 Na página que abrir, baixe o arquivo `Clipoteca-Setup-<versão>.exe`.
@@ -54,6 +56,10 @@ O app é instalado só para o seu usuário, em `%LOCALAPPDATA%\Clipoteca`.
 2. Escolha **MP4** ou **MP3**, a qualidade e a pasta, e clique em **Baixar**.
 3. Acompanhe em **Fila**. Quando terminar, o arquivo aparece em **Baixados**.
 
+![Tela Baixar com a prévia do vídeo: miniatura, título, canal, MP4 ou MP3 e qualidade](imagens/baixar.png)
+
+![Fila com um MP3 baixando](imagens/fila.png)
+
 ### Reprodutor
 
 Em **Baixados**, **Reproduzir** toca o vídeo ou o áudio numa barra na base da janela, que continua tocando enquanto você muda
@@ -72,6 +78,8 @@ faixa veio: a pasta aberta, os favoritos, a playlist ou, em **Baixados**, os ite
 vídeo). Na barra ficam também **aleatório** e **repetir** (desligado, todas ou uma).
 
 ### Pastas, favoritos e playlists
+
+![Playlist aberta com três músicas](imagens/playlists.png)
 
 - **Pastas** mostra a pasta de downloads e as subpastas dela: entre numa pasta com um clique e volte com **Voltar um nível**.
   Tocar um arquivo toca a pasta inteira, a partir dele. Formatos: MP3, M4A, AAC, FLAC, OGG, Opus e WAV (áudio), MP4 e WebM
@@ -95,11 +103,17 @@ da janela grande continua encerrando o app.
 
 ### Mini player
 
+| Música | Vídeo |
+| --- | --- |
+| ![Mini player com música](imagens/mini-musica.png) | ![Mini player com vídeo](imagens/mini-video.png) |
+
 O botão **Mini player** da barra do reprodutor transforma a janela numa janelinha, com a capa ou o vídeo. Arraste por qualquer
 ponto que não seja botão. É compacto: capa quadrada ao lado do título e dos controles. O alfinete deixa a janelinha por cima
 das outras (alguns jogos em tela cheia ficam por cima mesmo assim); as setas voltam à janela grande; o ✕ esconde na bandeja.
 
 ### Barrinhas e equalizador
+
+![Equalizador no estilo Rock](imagens/equalizador.png)
 
 As **barrinhas do som** aparecem na barra do reprodutor e no mini player. Clique nelas para trocar a cor (Coral, Ciano, Verde,
 Roxo, Amarelo, Branco, **Pela capa** ou **Por altura**). Em **Configurações** dá para escolher a cor ou desligá-las.
@@ -184,6 +198,17 @@ O código mostrado deve ser igual ao do `SHA256SUMS.txt` (maiúsculas ou minúsc
 
 Abra uma [issue](https://github.com/adrianosantostreina/Clipoteca/issues), em português ou inglês. Informe a versão do Windows, o
 que você fez e a mensagem que apareceu.
+
+## Créditos das imagens
+
+As telas mostram trechos e miniaturas destes vídeos do canal [Blender](https://www.youtube.com/@BlenderOfficial) no YouTube,
+publicados ali com a [licença Creative Commons Atribuição](https://support.google.com/youtube/answer/2797468?hl=pt-BR):
+
+- [Big Buck Bunny](https://www.youtube.com/watch?v=aqz-KE-bpKQ)
+- [Caminandes 3: Llamigos](https://www.youtube.com/watch?v=SkVqJ1SGeL0)
+- [Cosmos Laundromat](https://www.youtube.com/watch?v=Y-rmzh0PI3c)
+- [Glass Half](https://www.youtube.com/watch?v=lqiN98z6Dak)
+- [Hero](https://www.youtube.com/watch?v=pKmSdY56VtY)
 
 ## Programas de terceiros
 

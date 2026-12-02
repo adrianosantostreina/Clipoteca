@@ -5,6 +5,8 @@
 Download YouTube videos as **MP4**, or just the audio as **MP3**, with a download queue, and listen and watch inside the app:
 folders, favorites and playlists. A free Windows application.
 
+![Clipoteca playing a video, with the Downloaded list and the player bar](imagens/topo.png)
+
 ## [⬇ Download the latest version](https://github.com/adrianosantostreina/Clipoteca/releases/latest)
 
 On that page, download the `Clipoteca-Setup-<version>.exe` file.
@@ -55,6 +57,10 @@ The app is installed for your user only, in `%LOCALAPPDATA%\Clipoteca`.
 2. Choose **MP4** or **MP3**, the quality and the folder, then click **Baixar** (Download).
 3. Follow it in **Fila** (Queue). When it finishes, the file appears in **Baixados** (Downloaded).
 
+![Download screen with the video preview: thumbnail, title, channel, MP4 or MP3 and quality](imagens/baixar.png)
+
+![Queue with an MP3 downloading](imagens/fila.png)
+
 ### Player
 
 In **Baixados** (Downloaded), **Reproduzir** (Play) plays the video or audio in a bar at the bottom of the window, which keeps
@@ -73,6 +79,8 @@ walk the list the track came from: the open folder, the favorites, the playlist 
 with music, video with video). The bar also has **shuffle** and **repeat** (off, all or one).
 
 ### Folders, favorites and playlists
+
+![An open playlist with three songs](imagens/playlists.png)
 
 - **Pastas** (Folders) shows the downloads folder and its subfolders: click a folder to enter it and **Voltar um nível** (Up one
   level) to go back. Playing a file plays the whole folder from it. Formats: MP3, M4A, AAC, FLAC, OGG, Opus and WAV (audio), MP4
@@ -96,11 +104,17 @@ the first time. The **X** on the large window still closes the app.
 
 ### Mini player
 
+| Music | Video |
+| --- | --- |
+| ![Mini player with music](imagens/mini-musica.png) | ![Mini player with video](imagens/mini-video.png) |
+
 The **Mini player** button on the player bar turns the window into a small one, showing the cover art or the video. Drag it by any
 spot that is not a button. It is compact: a square cover next to the title and controls. The pin keeps it on top of other windows
 (some full-screen games stay above it anyway); the arrows go back to the large window; ✕ hides it in the tray.
 
 ### Spectrum bars and equalizer
+
+![Equalizer with the Rock style](imagens/equalizador.png)
 
 The **spectrum bars** appear on the player bar and in the mini player. Click them to change the color (Coral, Ciano, Verde, Roxo,
 Amarelo, Branco, **Pela capa** — from the cover art — or **Por altura** — by height). In **Configurações** (Settings) you can pick
@@ -187,6 +201,17 @@ The hash shown must match the one in `SHA256SUMS.txt` (upper or lower case does 
 
 Open an [issue](https://github.com/adrianosantostreina/Clipoteca/issues), in Portuguese or English. Include your Windows version,
 what you did and the message you saw.
+
+## Image credits
+
+The screenshots show excerpts and thumbnails of these videos from the [Blender](https://www.youtube.com/@BlenderOfficial) channel on
+YouTube, published there under the [Creative Commons Attribution license](https://support.google.com/youtube/answer/2797468?hl=en):
+
+- [Big Buck Bunny](https://www.youtube.com/watch?v=aqz-KE-bpKQ)
+- [Caminandes 3: Llamigos](https://www.youtube.com/watch?v=SkVqJ1SGeL0)
+- [Cosmos Laundromat](https://www.youtube.com/watch?v=Y-rmzh0PI3c)
+- [Glass Half](https://www.youtube.com/watch?v=lqiN98z6Dak)
+- [Hero](https://www.youtube.com/watch?v=pKmSdY56VtY)
 
 ## Third-party software
 
