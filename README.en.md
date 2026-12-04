@@ -3,13 +3,16 @@
 # Clipoteca
 
 Download YouTube videos as **MP4**, or just the audio as **MP3**, with a download queue, and listen and watch inside the app:
-folders, favorites and playlists. A free Windows application.
+folders, favorites and playlists. A free application for Windows, with a test version for Mac.
 
 ![Clipoteca playing a video, with the Downloaded list and the player bar](imagens/topo.png)
 
 ## [⬇ Download the latest version](https://github.com/adrianosantostreina/Clipoteca/releases/latest)
 
-On that page, download the `Clipoteca-Setup-<version>.exe` file.
+On that page, download the file for your computer:
+
+- **Windows:** `Clipoteca-Setup-<version>.exe`.
+- **Mac with an Apple chip (test version):** `Clipoteca-<version>-arm64.dmg`. See [how to install on a Mac](#on-a-mac-test-version).
 
 ## What it does
 
@@ -34,7 +37,7 @@ meaning.
 
 ## Requirements
 
-- Windows 10 or 11, 64-bit.
+- Windows 10 or 11, 64-bit. For Mac, see [On a Mac](#on-a-mac-test-version).
 - An internet connection.
 - About 1.5 GB of free disk space to install; afterwards the app takes about 710 MB.
 - No administrator password needed.
@@ -50,6 +53,32 @@ meaning.
    answer "No", installation finishes and the app offers a **Baixar agora** (Download now) button on first launch.
 
 The app is installed for your user only, in `%LOCALAPPDATA%\Clipoteca`.
+
+## On a Mac (test version)
+
+For Macs with an Apple chip (M1 or later) and macOS 13 or later. The app and the programs it downloads take about 510 MB.
+
+1. On the release page, download the `Clipoteca-<version>-arm64.dmg` file, open it and drag **Clipoteca** to **Applications**.
+2. Open Clipoteca. The Mac will block it, because the app does not have Apple's paid signature. Click the button that closes the
+   warning, not **Move to Trash**. If you prefer, [verify the file](#verify-the-downloaded-file) before going on.
+3. Go to **System Settings → Privacy & Security**, scroll down to **Security** and click **Open Anyway**, next to Clipoteca's name.
+   The button stays there for about an hour after the attempt.
+4. Confirm and type your Mac password. After that the app opens normally; when you install a new version, repeat steps 2 to 4.
+5. On first launch, click **Baixar agora** (Download now) so the app downloads yt-dlp and FFmpeg.
+
+On a company or school Mac, the administrator may have turned this option off.
+
+What is different from Windows:
+
+- The red button **hides** the window, and the music and downloads continue; click the Dock icon to bring it back. To quit, use
+  **Cmd+Q**.
+- Instead of the system tray, right-click the Dock icon: **Reproduzir/Pausar** (Play/Pause), **Anterior** (Previous), **Próxima**
+  (Next) and **Mini player**.
+- The `clipo` command is not available on the Mac yet.
+- FFmpeg comes from [Martin Riedl's builds](https://ffmpeg.martin-riedl.de/).
+
+To uninstall, quit the app and drag **Clipoteca** from Applications to the Trash. To also delete the history, favorites, playlists,
+yt-dlp and FFmpeg, delete the `~/Library/Application Support/Clipoteca` folder. Your videos stay in `Downloads/Clipoteca`.
 
 ## How to use
 
@@ -195,12 +224,14 @@ The release page also provides `SHA256SUMS.txt`. In PowerShell, inside your down
 Get-FileHash .\Clipoteca-Setup-*.exe -Algorithm SHA256
 ```
 
+On a Mac, use Terminal: `shasum -a 256 ~/Downloads/Clipoteca-*.dmg`.
+
 The hash shown must match the one in `SHA256SUMS.txt` (upper or lower case does not matter).
 
 ## Questions and problems
 
-Open an [issue](https://github.com/adrianosantostreina/Clipoteca/issues), in Portuguese or English. Include your Windows version,
-what you did and the message you saw.
+Open an [issue](https://github.com/adrianosantostreina/Clipoteca/issues), in Portuguese or English. Include your Windows or macOS
+version, what you did and the message you saw.
 
 ## Image credits
 

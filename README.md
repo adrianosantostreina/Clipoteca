@@ -3,13 +3,16 @@
 # Clipoteca
 
 Baixe vídeos do YouTube em **MP4** ou só o áudio em **MP3**, com fila de downloads, e ouça e assista no próprio app: pastas,
-favoritos e playlists. Aplicativo para Windows, gratuito.
+favoritos e playlists. Aplicativo gratuito para Windows, com versão de teste para Mac.
 
 ![Clipoteca tocando um vídeo, com a lista de Baixados e a barra do reprodutor](imagens/topo.png)
 
 ## [⬇ Baixar a versão mais recente](https://github.com/adrianosantostreina/Clipoteca/releases/latest)
 
-Na página que abrir, baixe o arquivo `Clipoteca-Setup-<versão>.exe`.
+Na página que abrir, baixe o arquivo do seu computador:
+
+- **Windows:** `Clipoteca-Setup-<versão>.exe`.
+- **Mac com chip Apple (versão de teste):** `Clipoteca-<versão>-arm64.dmg`. Veja [como instalar no Mac](#no-mac-versão-de-teste).
 
 ## O que ele faz
 
@@ -33,7 +36,7 @@ A interface e as mensagens do aplicativo são em **português**.
 
 ## Requisitos
 
-- Windows 10 ou 11, 64 bits.
+- Windows 10 ou 11, 64 bits. Para Mac, veja [No Mac](#no-mac-versão-de-teste).
 - Conexão com a internet.
 - Cerca de 1,5 GB livres em disco para instalar; depois, o app ocupa cerca de 710 MB.
 - Não precisa de senha de administrador.
@@ -49,6 +52,35 @@ A interface e as mensagens do aplicativo são em **português**.
    Respondendo "Não", a instalação termina e o app oferece o botão **Baixar agora** na primeira abertura.
 
 O app é instalado só para o seu usuário, em `%LOCALAPPDATA%\Clipoteca`.
+
+## No Mac (versão de teste)
+
+Para Mac com chip Apple (M1 ou mais novo) e macOS 13 ou mais novo. O app e os programas que ele baixa ocupam cerca de 510 MB.
+
+1. Na página da versão, baixe o arquivo `Clipoteca-<versão>-arm64.dmg`, abra e arraste o **Clipoteca** para **Applications**
+   (Aplicativos).
+2. Abra o Clipoteca. O Mac vai bloquear, porque o app não tem a assinatura paga da Apple. Clique em **OK**, e não em **Mover para
+   o Lixo**. Se quiser, [confira o arquivo](#conferir-o-arquivo-baixado) antes de continuar.
+3. Vá em **Ajustes do Sistema → Privacidade e Segurança**, role até **Segurança** e clique em **Abrir Mesmo Assim**, ao lado do
+   nome do Clipoteca. O botão fica ali por cerca de uma hora depois da tentativa.
+4. Confirme e digite a senha do Mac. Das próximas vezes, o app abre normalmente; ao instalar uma versão nova, repita os passos 2
+   a 4.
+5. Na primeira abertura, clique em **Baixar agora** para o app baixar o yt-dlp e o FFmpeg.
+
+Num Mac de empresa ou escola, o administrador pode ter desativado essa opção.
+
+O que muda em relação ao Windows:
+
+- O botão vermelho **esconde** a janela, e a música e os downloads continuam; clique no ícone do Dock para voltar. Para encerrar,
+  use **Cmd+Q**.
+- No lugar da bandeja, clique com o botão direito no ícone do Dock: **Reproduzir/Pausar**, **Anterior**, **Próxima** e **Mini
+  player**.
+- O comando `clipo` ainda não existe no Mac.
+- O FFmpeg vem das [compilações de Martin Riedl](https://ffmpeg.martin-riedl.de/).
+
+Para desinstalar, encerre o app e arraste o **Clipoteca** de Aplicativos para o Lixo. Para apagar também o histórico, os favoritos,
+as playlists, o yt-dlp e o FFmpeg, apague a pasta `~/Library/Application Support/Clipoteca`. Os seus vídeos continuam em
+`Downloads/Clipoteca`.
 
 ## Como usar
 
@@ -192,12 +224,14 @@ A página da versão traz também o `SHA256SUMS.txt`. No PowerShell, na pasta do
 Get-FileHash .\Clipoteca-Setup-*.exe -Algorithm SHA256
 ```
 
+No Mac, use o Terminal: `shasum -a 256 ~/Downloads/Clipoteca-*.dmg`.
+
 O código mostrado deve ser igual ao do `SHA256SUMS.txt` (maiúsculas ou minúsculas não importam).
 
 ## Dúvidas e problemas
 
-Abra uma [issue](https://github.com/adrianosantostreina/Clipoteca/issues), em português ou inglês. Informe a versão do Windows, o
-que você fez e a mensagem que apareceu.
+Abra uma [issue](https://github.com/adrianosantostreina/Clipoteca/issues), em português ou inglês. Informe a versão do Windows ou
+do macOS, o que você fez e a mensagem que apareceu.
 
 ## Créditos das imagens
 
