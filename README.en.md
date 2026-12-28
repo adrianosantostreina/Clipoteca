@@ -3,16 +3,15 @@
 # Clipoteca
 
 Download YouTube videos as **MP4**, or just the audio as **MP3**, with a download queue, and listen and watch inside the app:
-folders, favorites and playlists. A free application for Windows, with a test version for Mac.
+folders, favorites, playlists, lyrics and radio. A free application for Windows, with a test version for Mac.
 
 ![Clipoteca playing a video, with the Downloaded list and the player bar](imagens/topo.png)
 
 ## [⬇ Download the latest version](https://github.com/adrianosantostreina/Clipoteca/releases/latest)
 
-On that page, download the file for your computer:
-
-- **Windows:** `Clipoteca-Setup-<version>.exe`.
-- **Mac with an Apple chip (test version):** `Clipoteca-<version>-arm64.dmg`. See [how to install on a Mac](#on-a-mac-test-version).
+- **Windows:** on that page, download `Clipoteca-Setup-<version>.exe`.
+- **Mac with an Apple chip (test version):** the Mac stays on 2.7.0, without the features added since. Download
+  `Clipoteca-2.7.0-arm64.dmg` from the [2.7.0 page](https://github.com/adrianosantostreina/Clipoteca/releases/tag/2.7.0). See [how to install on a Mac](#on-a-mac-test-version).
 
 ## What it does
 
@@ -24,7 +23,10 @@ On that page, download the file for your computer:
 - **Baixados** (Downloaded) list: play inside the app, open with Windows, show in folder.
 - **Pastas** (Folders): plays everything in the downloads folder, including music and videos you copied there yourself, with
   subfolders.
-- **Favoritos** (Favorites, ♥) and named **Playlists**; **shuffle** and **repeat**.
+- **Favoritos** (Favorites, ♥) and named **Playlists**; **shuffle** and **repeat**, also in the Windows media controls.
+- **Organizar** (Organize): fills in the title, artist, album and cover of your music, with undo.
+- Automatic **Listas** (Lists: most played, recently played, recently added) and **Letra** (Lyrics) that follow the song.
+- Live **Rádios** (Radio) and a radio of your own library, which plays similar songs already on your computer.
 - **System tray** and **mini player**, to listen or watch without the large window in the way.
 - An **equalizer** with presets and a custom setting, and **spectrum bars** in several colors.
 - Choose the destination folder (the default is `Downloads\Clipoteca`).
@@ -58,7 +60,7 @@ The app is installed for your user only, in `%LOCALAPPDATA%\Clipoteca`.
 
 For Macs with an Apple chip (M1 or later) and macOS 13 or later. The app and the programs it downloads take about 510 MB.
 
-1. On the release page, download the `Clipoteca-<version>-arm64.dmg` file, open it and drag **Clipoteca** to **Applications**.
+1. On the [2.7.0 page](https://github.com/adrianosantostreina/Clipoteca/releases/tag/2.7.0), download the `Clipoteca-2.7.0-arm64.dmg` file, open it and drag **Clipoteca** to **Applications**.
 2. Open Clipoteca. The Mac will block it, because the app does not have Apple's paid signature. Click the button that closes the
    warning, not **Move to Trash**. If you prefer, [verify the file](#verify-the-downloaded-file) before going on.
 3. Go to **System Settings → Privacy & Security**, scroll down to **Security** and click **Open Anyway**, next to Clipoteca's name.
@@ -114,11 +116,31 @@ with music, video with video). The bar also has **shuffle** and **repeat** (off,
 - **Pastas** (Folders) shows the downloads folder and its subfolders: click a folder to enter it and **Voltar um nível** (Up one
   level) to go back. Playing a file plays the whole folder from it. Formats: MP3, M4A, AAC, FLAC, OGG, Opus and WAV (audio), MP4
   and WebM (video).
+- **Adicionar pasta** (Add folder) shows other music folders on your computer without copying anything. Clipoteca only reads those
+  folders: it never changes or deletes their files.
 - The **♥** on each track (and on the player bar) saves it to **Favoritos** (Favorites); **Tocar todos** (Play all) plays the list.
 - The **+** adds to a playlist. In **Playlists**, create, rename and delete your lists; deleting a playlist does not delete the
   files.
 - If a file is moved or deleted, it disappears from Baixados and shows as **Arquivo não encontrado** (File not found) in Favorites
   and Playlists, where **Remover** (Remove) takes it out.
+
+### Organize, lists and lyrics
+
+- **Organizar** (Organize) looks up the title, artist, album and cover and writes them inside the file; the sound and the file name do
+  not change. You review and choose what to write. **Corrigir downloads novos sozinho** (fix new downloads automatically) is on by default and only writes
+  when it is certain. **Completar as músicas que já estão na pasta** (complete the music already in the folder) is off by default and
+  only fills in what is empty. Anything written automatically can be undone.
+- **Listas** (Lists) shows the most played, recently played and recently added songs.
+- **Letra** (Lyrics) shows the lyrics of the current song. When they are timed, the current line is highlighted; click a line to jump
+  to it.
+
+### Radio and similar songs
+
+- **Rádios** plays live stations, by name or style. The **♥** saves them to **Minhas rádios** (My stations).
+- **Tocar parecidas com esta música** (play songs similar to this one), under each track's **⋯** button, and **Rádio da biblioteca**
+  (library radio) play only songs already on your computer. The app does not download the suggestions.
+- [ListenBrainz](https://listenbrainz.org/) is optional and free: it records what you listen to in your account. Paste your account's
+  code in **Configurações** (Settings).
 
 ### System tray
 
@@ -218,7 +240,7 @@ uninstallation then ends with an error and no message. Close the app and try aga
 
 ## Verify the downloaded file
 
-The release page also provides `SHA256SUMS.txt`. In PowerShell, inside your download folder:
+The release page shows the SHA-256 code of the installer. In PowerShell, inside your download folder:
 
 ```powershell
 Get-FileHash .\Clipoteca-Setup-*.exe -Algorithm SHA256
@@ -226,7 +248,8 @@ Get-FileHash .\Clipoteca-Setup-*.exe -Algorithm SHA256
 
 On a Mac, use Terminal: `shasum -a 256 ~/Downloads/Clipoteca-*.dmg`.
 
-The hash shown must match the one in `SHA256SUMS.txt` (upper or lower case does not matter).
+The hash shown must match the one on the release page (upper or lower case does not matter). For 2.7.0, it is in the
+`SHA256SUMS.txt` file.
 
 ## Questions and problems
 
@@ -244,6 +267,13 @@ YouTube, published there under the [Creative Commons Attribution license](https:
 - [Glass Half](https://www.youtube.com/watch?v=lqiN98z6Dak)
 - [Hero](https://www.youtube.com/watch?v=pKmSdY56VtY)
 
+## Services the app contacts
+
+To fill in song data, show lyrics and find stations, the app queries free internet services, sending only what the search needs, such
+as the song and artist name: [Deezer](https://www.deezer.com/), [iTunes](https://www.apple.com/itunes/), [LRCLIB](https://lrclib.net/),
+[ListenBrainz](https://listenbrainz.org/), [MusicBrainz](https://musicbrainz.org/) and [Radio Browser](https://www.radio-browser.info/).
+What you listen to is only recorded on ListenBrainz if you connect your account.
+
 ## Third-party software
 
 | Software | License | How it reaches your computer |
@@ -251,7 +281,7 @@ YouTube, published there under the [Creative Commons Attribution license](https:
 | [Electron](https://www.electronjs.org/), with Chromium and its libraries (including Chromium's `ffmpeg.dll`) | MIT and others; texts in `LICENSE.electron.txt` and `LICENSES.chromium.html`, in the application folder | inside the installer |
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | source under The Unlicense; the distributed `yt-dlp.exe` is GPLv3+ | downloaded from the project's official page |
 | [FFmpeg](https://ffmpeg.org/) programs (`ffmpeg.exe` and `ffprobe.exe`) | GPL | downloaded from [BtbN's builds](https://github.com/BtbN/FFmpeg-Builds); not included in the installer |
-| [Inter](https://rsms.me/inter/) and [Outfit](https://github.com/Outfitio/Outfit-Fonts) fonts | SIL Open Font License | inside the installer |
+| [Inter](https://rsms.me/inter/), [Outfit](https://github.com/Outfitio/Outfit-Fonts) and [Space Grotesk](https://github.com/floriankarsten/space-grotesk) fonts | SIL Open Font License | inside the installer |
 
 ## Responsible use
 

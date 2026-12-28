@@ -3,16 +3,15 @@
 # Clipoteca
 
 Baixe vídeos do YouTube em **MP4** ou só o áudio em **MP3**, com fila de downloads, e ouça e assista no próprio app: pastas,
-favoritos e playlists. Aplicativo gratuito para Windows, com versão de teste para Mac.
+favoritos, playlists, letra das músicas e rádios. Aplicativo gratuito para Windows, com versão de teste para Mac.
 
 ![Clipoteca tocando um vídeo, com a lista de Baixados e a barra do reprodutor](imagens/topo.png)
 
 ## [⬇ Baixar a versão mais recente](https://github.com/adrianosantostreina/Clipoteca/releases/latest)
 
-Na página que abrir, baixe o arquivo do seu computador:
-
-- **Windows:** `Clipoteca-Setup-<versão>.exe`.
-- **Mac com chip Apple (versão de teste):** `Clipoteca-<versão>-arm64.dmg`. Veja [como instalar no Mac](#no-mac-versão-de-teste).
+- **Windows:** na página que abrir, baixe o `Clipoteca-Setup-<versão>.exe`.
+- **Mac com chip Apple (versão de teste):** o Mac continua na 2.7.0, sem as novidades das versões seguintes. Baixe o
+  `Clipoteca-2.7.0-arm64.dmg` na [página da 2.7.0](https://github.com/adrianosantostreina/Clipoteca/releases/tag/2.7.0). Veja [como instalar no Mac](#no-mac-versão-de-teste).
 
 ## O que ele faz
 
@@ -24,7 +23,10 @@ Na página que abrir, baixe o arquivo do seu computador:
 - **Baixados**: reproduzir dentro do app, abrir no Windows, mostrar na pasta.
 - **Pastas**: toca tudo o que está na pasta de downloads, inclusive músicas e vídeos que você mesmo copiou para lá, com
   subpastas.
-- **Favoritos** (♥) e **Playlists** com nome; **aleatório** e **repetir**.
+- **Favoritos** (♥) e **Playlists** com nome; **aleatório** e **repetir**, também na central de mídia do Windows.
+- **Organizar**: completa nome, artista, álbum e capa das músicas, com opção de desfazer.
+- **Listas** automáticas (mais tocadas, tocadas há pouco e adicionadas há pouco) e **Letra** que acompanha a música.
+- **Rádios** ao vivo e a rádio da sua biblioteca, que toca músicas parecidas que já estão no computador.
 - **Bandeja do Windows** e **mini player**, para ouvir ou assistir sem a janela grande na frente.
 - **Equalizador** com estilos prontos e ajuste próprio, e **barrinhas do som** em várias cores.
 - Escolha da pasta de destino (o padrão é `Downloads\Clipoteca`).
@@ -57,7 +59,7 @@ O app é instalado só para o seu usuário, em `%LOCALAPPDATA%\Clipoteca`.
 
 Para Mac com chip Apple (M1 ou mais novo) e macOS 13 ou mais novo. O app e os programas que ele baixa ocupam cerca de 510 MB.
 
-1. Na página da versão, baixe o arquivo `Clipoteca-<versão>-arm64.dmg`, abra e arraste o **Clipoteca** para **Applications**
+1. Na [página da 2.7.0](https://github.com/adrianosantostreina/Clipoteca/releases/tag/2.7.0), baixe o arquivo `Clipoteca-2.7.0-arm64.dmg`, abra e arraste o **Clipoteca** para **Applications**
    (Aplicativos).
 2. Abra o Clipoteca. O Mac vai bloquear, porque o app não tem a assinatura paga da Apple. Clique em **OK**, e não em **Mover para
    o Lixo**. Se quiser, [confira o arquivo](#conferir-o-arquivo-baixado) antes de continuar.
@@ -116,11 +118,30 @@ vídeo). Na barra ficam também **aleatório** e **repetir** (desligado, todas o
 - **Pastas** mostra a pasta de downloads e as subpastas dela: entre numa pasta com um clique e volte com **Voltar um nível**.
   Tocar um arquivo toca a pasta inteira, a partir dele. Formatos: MP3, M4A, AAC, FLAC, OGG, Opus e WAV (áudio), MP4 e WebM
   (vídeo).
+- **Adicionar pasta** mostra outras pastas de música do computador sem copiar nada. O Clipoteca só lê essas pastas: não altera nem
+  apaga os arquivos delas.
 - O **♥** de cada faixa (e o da barra do reprodutor) guarda em **Favoritos**; **Tocar todos** toca a lista.
 - O **+** adiciona a uma playlist. Em **Playlists**, crie, renomeie e apague as suas listas; apagar uma playlist não apaga os
   arquivos.
 - Se um arquivo for movido ou apagado, ele some de Baixados e aparece como **Arquivo não encontrado** em Favoritos e Playlists,
   de onde sai com **Remover**.
+
+### Organizar, listas e letra
+
+- **Organizar** procura nome, artista, álbum e capa e grava dentro do arquivo; o som e o nome do arquivo não mudam. Você confere e
+  escolhe o que gravar. **Corrigir downloads novos sozinho** vem ligado e só grava quando há certeza. **Completar as músicas que já estão na
+  pasta** vem desligado e preenche só o que está vazio. O que foi gravado sozinho pode ser desfeito.
+- **Listas** mostra as mais tocadas, as tocadas há pouco e as adicionadas há pouco.
+- **Letra** mostra a letra da música que está tocando. Quando ela tem os tempos, a linha certa fica em destaque; clique numa linha
+  para ir até ela.
+
+### Rádios e músicas parecidas
+
+- **Rádios** toca emissoras ao vivo, por nome ou estilo. O **♥** guarda em **Minhas rádios**.
+- **Tocar parecidas com esta música**, no botão **⋯** de cada faixa, e a **Rádio da biblioteca** tocam só músicas que já estão no seu
+  computador. O app não baixa as sugestões.
+- O [ListenBrainz](https://listenbrainz.org/) é opcional e gratuito: registra na sua conta o que você ouve. Em **Configurações**, cole
+  o código da sua conta.
 
 ### Bandeja
 
@@ -218,7 +239,7 @@ termina com erro e sem mensagem. Feche o app e tente de novo. Na 2.2.0, feche o 
 
 ## Conferir o arquivo baixado
 
-A página da versão traz também o `SHA256SUMS.txt`. No PowerShell, na pasta do download:
+A página da versão mostra o código SHA-256 do instalador. No PowerShell, na pasta do download:
 
 ```powershell
 Get-FileHash .\Clipoteca-Setup-*.exe -Algorithm SHA256
@@ -226,7 +247,8 @@ Get-FileHash .\Clipoteca-Setup-*.exe -Algorithm SHA256
 
 No Mac, use o Terminal: `shasum -a 256 ~/Downloads/Clipoteca-*.dmg`.
 
-O código mostrado deve ser igual ao do `SHA256SUMS.txt` (maiúsculas ou minúsculas não importam).
+O código mostrado deve ser igual ao da página da versão (maiúsculas ou minúsculas não importam). Na 2.7.0, ele está no arquivo
+`SHA256SUMS.txt`.
 
 ## Dúvidas e problemas
 
@@ -244,6 +266,13 @@ publicados ali com a [licença Creative Commons Atribuição](https://support.go
 - [Glass Half](https://www.youtube.com/watch?v=lqiN98z6Dak)
 - [Hero](https://www.youtube.com/watch?v=pKmSdY56VtY)
 
+## Serviços que o app consulta
+
+Para completar os dados, mostrar a letra e encontrar rádios, o app consulta serviços gratuitos da internet, enviando só o necessário
+para a busca, como o nome da música e do artista: [Deezer](https://www.deezer.com/), [iTunes](https://www.apple.com/itunes/),
+[LRCLIB](https://lrclib.net/), [ListenBrainz](https://listenbrainz.org/), [MusicBrainz](https://musicbrainz.org/) e
+[Radio Browser](https://www.radio-browser.info/). O que você ouve só é registrado no ListenBrainz se você conectar a sua conta.
+
 ## Programas de terceiros
 
 | Programa | Licença | Como chega ao seu computador |
@@ -251,7 +280,7 @@ publicados ali com a [licença Creative Commons Atribuição](https://support.go
 | [Electron](https://www.electronjs.org/), com o Chromium e as bibliotecas que o acompanham (inclusive o `ffmpeg.dll` do Chromium) | MIT e outras; textos em `LICENSE.electron.txt` e `LICENSES.chromium.html`, na pasta do app | dentro do instalador |
 | [yt-dlp](https://github.com/yt-dlp/yt-dlp) | código sob The Unlicense; o `yt-dlp.exe` distribuído é GPLv3+ | baixado da página oficial do projeto |
 | Programas [FFmpeg](https://ffmpeg.org/) (`ffmpeg.exe` e `ffprobe.exe`) | GPL | baixados das [compilações do BtbN](https://github.com/BtbN/FFmpeg-Builds); não vão dentro do instalador |
-| Fontes [Inter](https://rsms.me/inter/) e [Outfit](https://github.com/Outfitio/Outfit-Fonts) | SIL Open Font License | dentro do instalador |
+| Fontes [Inter](https://rsms.me/inter/), [Outfit](https://github.com/Outfitio/Outfit-Fonts) e [Space Grotesk](https://github.com/floriankarsten/space-grotesk) | SIL Open Font License | dentro do instalador |
 
 ## Uso responsável
 
